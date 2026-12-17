@@ -2,7 +2,7 @@
 
 **Data Analyst Jr · Data Scientist Jr · Cybersecurity Engineer** — Lisboa, Portugal
 
-Analiso dados com **SQL, Python e estatística**. Trago 6+ anos de experiência em TI e cibersegurança (setor financeiro e industrial).
+Analiso dados com **SQL, Python e estatística**. Trago 6+ anos de experiência em TI e cibersegurança (setor empresarial, finaneiro e industrial).
 
 ## Projetos de dados (TripleTen)
 | # | Projeto | O que mostra |
